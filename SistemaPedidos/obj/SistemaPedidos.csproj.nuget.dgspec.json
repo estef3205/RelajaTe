@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\USER\\Desktop\\RelajaTe\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj": {}
+    "C:\\Users\\ASUS TUF\\ucatec\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj": {}
   },
   "projects": {
-    "C:\\Users\\USER\\Desktop\\RelajaTe\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj": {
+    "C:\\Users\\ASUS TUF\\ucatec\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\USER\\Desktop\\RelajaTe\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj",
+        "projectUniqueName": "C:\\Users\\ASUS TUF\\ucatec\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj",
         "projectName": "SistemaPedidos",
-        "projectPath": "C:\\Users\\USER\\Desktop\\RelajaTe\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj",
-        "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\USER\\Desktop\\RelajaTe\\RelajaTe\\SistemaPedidos\\obj\\",
+        "projectPath": "C:\\Users\\ASUS TUF\\ucatec\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj",
+        "packagesPath": "C:\\Users\\ASUS TUF\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ASUS TUF\\ucatec\\RelajaTe\\SistemaPedidos\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\ASUS TUF\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
