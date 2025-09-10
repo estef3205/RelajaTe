@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\USER\\Desktop\\RelajaTe\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj": {}
+    "C:\\Users\\Rodrigo\\git\\relajate\\relajate\\SistemaPedidos\\SistemaPedidos.csproj": {}
   },
   "projects": {
-    "C:\\Users\\USER\\Desktop\\RelajaTe\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj": {
+    "C:\\Users\\Rodrigo\\git\\relajate\\relajate\\SistemaPedidos\\SistemaPedidos.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\USER\\Desktop\\RelajaTe\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj",
+        "projectUniqueName": "C:\\Users\\Rodrigo\\git\\relajate\\relajate\\SistemaPedidos\\SistemaPedidos.csproj",
         "projectName": "SistemaPedidos",
-        "projectPath": "C:\\Users\\USER\\Desktop\\RelajaTe\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj",
-        "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\USER\\Desktop\\RelajaTe\\RelajaTe\\SistemaPedidos\\obj\\",
+        "projectPath": "C:\\Users\\Rodrigo\\git\\relajate\\relajate\\SistemaPedidos\\SistemaPedidos.csproj",
+        "packagesPath": "C:\\Users\\Rodrigo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Rodrigo\\git\\relajate\\relajate\\SistemaPedidos\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Rodrigo\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
