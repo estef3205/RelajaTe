@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\USER\\Desktop\\RelajaTe\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj",
+      "projectUniqueName": "C:\\Users\\USER\\Desktop\\Competencias\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj",
       "projectName": "SistemaPedidos",
-      "projectPath": "C:\\Users\\USER\\Desktop\\RelajaTe\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj",
+      "projectPath": "C:\\Users\\USER\\Desktop\\Competencias\\RelajaTe\\SistemaPedidos\\SistemaPedidos.csproj",
       "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\USER\\Desktop\\RelajaTe\\RelajaTe\\SistemaPedidos\\obj\\",
+      "outputPath": "C:\\Users\\USER\\Desktop\\Competencias\\RelajaTe\\SistemaPedidos\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config"

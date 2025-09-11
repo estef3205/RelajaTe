@@ -1,0 +1,15 @@
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\bin\Debug\net9.0\SistemaPedidos.exe
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\bin\Debug\net9.0\SistemaPedidos.deps.json
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\bin\Debug\net9.0\SistemaPedidos.runtimeconfig.json
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\bin\Debug\net9.0\SistemaPedidos.dll
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\bin\Debug\net9.0\SistemaPedidos.pdb
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\obj\Debug\net9.0\SistemaPedidos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\obj\Debug\net9.0\SistemaPedidos.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\obj\Debug\net9.0\SistemaPedidos.AssemblyInfo.cs
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\obj\Debug\net9.0\SistemaPedidos.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\obj\Debug\net9.0\SistemaPedidos.sourcelink.json
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\obj\Debug\net9.0\SistemaPedidos.dll
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\obj\Debug\net9.0\refint\SistemaPedidos.dll
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\obj\Debug\net9.0\SistemaPedidos.pdb
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\obj\Debug\net9.0\SistemaPedidos.genruntimeconfig.cache
+C:\Users\USER\Desktop\Competencias\RelajaTe\SistemaPedidos\obj\Debug\net9.0\ref\SistemaPedidos.dll
